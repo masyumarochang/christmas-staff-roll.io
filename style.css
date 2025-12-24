@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #2e2e2e;
+    transition: background 1.5s ease, color 1.5s ease;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.start {
+    flex-direction: column;
+}
+
+#bgm-toggle {
+    font-size: 36px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+}
+
+#scroll-guide {
+    margin-top: 24px;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.message p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.staff-roll {
+    font-family: ui-monospace, monospace;
+    font-size: 14px;
+    line-height: 2;
+    display: block;
+    text-align: left;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.staff-roll p {
+    margin: 0.4em 0;
+    white-space: pre-wrap;
+}
+
+.merry {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2rem,6vw,3rem);
+    letter-spacing: 0.15em;
+    text-align: center;
+    margin: 120px 0 60px;
+}
+
+.fade {
+    opacity: 0;
+    transform: translate(20px);
+    transition: opasity 1s ease, transform 1s ease;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+body.morning {
+    background: linear-gradient(#fff2c6,#eaf4ff);
+}
+
+body.day {
+    background: #eaf4ff;
+}
+
+body.evening {
+    background: linear-gradient(#ffb7a5,#8b6fc9);
+}
+
+body.night {
+    background: #0f1a2b;
+    color: #e6e6e6;
+}
+
+#bgm-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hint {
+  font-size: 10px;
+  opacity: 0.6;
+  margin-top: 4px;
+}
+
+.staff-roll p:last-child {
+  font-size: 1.1em;
+  letter-spacing: 0.08em;
+}
+
+.merry::before,
+.merry::after {
+  content: " ✨❄️ ";
+  opacity: 0.6;
+}
+
+.end-deco {
+  text-align: center;
+  font-size: 1.4rem;
+  letter-spacing: 0.4em;
+  opacity: 0.7;
+  margin: 80px 0 40px;
+}
